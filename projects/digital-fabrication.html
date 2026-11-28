@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Digital Fabrication — Yi-Yang Chang</title>
+<meta name="description" content="A lamp milled by a robot arm and a vase cast to fit its CNC-milled stand.">
+<meta property="og:title" content="Digital Fabrication — Yi-Yang Chang">
+<meta property="og:description" content="A lamp milled by a robot arm and a vase cast to fit its CNC-milled stand.">
+<meta property="og:image" content="../img/cover/ai.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,300;0,400;0,600;1,300&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="../index.html">Yi-Yang Chang</a>
+  <nav><a href="../index.html#work">Work</a><a href="../about.html">About</a><a href="mailto:ian920211@gmail.com">Contact</a></nav>
+</header>
+<main>
+<article class="project">
+  <header class="p-head">
+    <span class="no">02</span>
+    <h1>Digital Fabrication</h1>
+    <p class="sub">Work with Machines: KUKA Robot + CNC, 2 Prototypes · Spring 2026</p>
+    <p class="line">A lamp milled by a robot arm and a vase cast to fit its CNC-milled stand.</p>
+  </header>
+  <div class="p-info"><div class="p-intro"><p>Two prototypes test how digital design negotiates with machines and materials. For a floor lamp, toolpaths for a KUKA arm were balanced against its reach, joint limits and collisions to carve one continuous groove into an irregular salvaged branch, which now holds a flexible LED strip behind 3D-printed diffusers shaped to the cut. For a vase, one parametric model linked slip-cast ceramic with CNC-milled aluminum, so the base of the vase defines the metal stand it locks into.</p></div><dl class="facts"><div><dt>Prototypes</dt><dd>Driftwood Floor Lamp · Hybrid Material Vase</dd></div><div><dt>Software</dt><dd>Rhino 8 · Grasshopper · Fusion 360 · KUKA</dd></div><div><dt>Fabrication</dt><dd>Robotic timber milling · CNC aluminum milling · Ceramic slip casting · FDM 3D printing</dd></div><div><dt>Lamp</dt><dd>450 × 400 × 1200 mm, 4.2 kg · about 1 week · approx. NTD 1,200</dd></div><div><dt>Vase</dt><dd>200 × 200 × 300 mm, 1.5 kg · about 1 week · approx. NTD 1,000</dd></div></dl></div>
+  <div class="items"><article><h3>Driftwood Floor Lamp</h3><p class="item-date">Robotic Timber Milling / 3D Printing</p><p>This project explores the intersection of computational subtractive manufacturing and non-standard natural materials. Utilizing a multi-axis robotic arm, the workflow translates complex digital curvatures directly onto an irregular salvaged branch, a task virtually impossible with conventional woodworking tools. By carving high-precision 3D toolpaths that negotiate the timber’s organic morphology, the groove accommodates a flexible LED strip alongside custom 3D-printed lampshades conforming directly to the milled surface, transforming decaying timber into a functional luminaire where artificial light articulates natural growth lines. Form generation was strictly governed by robotic kinematics, bounded by reach envelopes, axis limits, collision avoidance and singularities rather than arbitrary sketching. Assembly revealed tolerance discrepancies between the subtractive robotic milling and the additive 3D-printed diffusers: variations in toolpath deflection and print shrinkage caused slight mismatches along the curved interface.</p></article><article><h3>Hybrid Material Vase</h3><p class="item-date">Metal CNC Milling / Ceramic Slip Casting / 3D Printing</p><p>This project investigates the structural interface between two antithetical digital workflows: additive ceramic slip casting and subtractive CNC aluminum milling. Using a centralized parametric model in Grasshopper and Fusion 360, the vase base geometry directly drove the interlocking logic of a 3 mm aluminum sheet stand. Because the milling bit was wider than the sheet was thick, the cut slots were too wide for the two plates to interlock rigidly, so a custom 3D-printed cross-joint was added as the core that locks the stand together. The initial model left out ceramic firing shrinkage, so the fired vase sat loosely in the frame. Hybrid fabrication needs material shrinkage and toolpath compensation linked directly into the computational model.</p></article></div>
+  <section class="sheets">
+  <p class="hint">Click a sheet to view it at full size.</p>
+  <figure class="sheet"><img src="../img/pages/p20.jpg" alt="Digital Fabrication, sheet 1" loading="lazy" width="2200" height="1556"></figure>
+  <figure class="sheet"><img src="../img/pages/p21.jpg" alt="Digital Fabrication, sheet 2" loading="lazy" width="2200" height="1556"></figure>
+  </section>
+  <nav class="pager">
+    <a href="ai-architecture.html">← AI x Architecture</a>
+    <a href="jiaba-elementary-school.html">Jiaba Elementary School →</a>
+  </nav>
+</article>
+</main>
+<footer class="foot">
+  <span>© 2026 Yi-Yang Chang</span>
+  <span><a href="mailto:ian920211@gmail.com">ian920211@gmail.com</a> · <a href="https://github.com/cy9202">GitHub</a></span>
+</footer>
+<div class="lightbox" hidden><button class="lb-close" aria-label="Close">×</button><div class="lb-scroll"><img alt=""></div></div>
+<script src="../site.js"></script>
+</body>
+</html>
