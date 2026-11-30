@@ -17,3 +17,30 @@ function close() { lb.hidden = true; document.body.style.overflow = ''; }
 lbScroll.addEventListener('click', close);
 lb.querySelector('.lb-close').addEventListener('click', close);
 document.addEventListener('keydown', ev => { if (ev.key === 'Escape' && !lb.hidden) close(); });
+// 首頁網狀圖：滑到專案→放大、顯示名稱、相連技能留著、其他慢慢淡掉
+const net = document.querySelector('.net');
+if (net) {
+  const all = net.querySelectorAll('.link, .skill, .proj');
+  const clear = () => { net.classList.remove('focus'); all.forEach(n => n.classList.remove('on', 'hot')); };
+  const light = (sel) => { net.classList.add('focus'); net.querySelectorAll(sel).forEach(n => n.classList.add('on')); };
+  net.querySelectorAll('.proj').forEach(a => {
+    const p = a.dataset.p;
+    const on = () => {
+      clear();
+      const skills = [...net.querySelectorAll(`.link[data-p="${p}"]`)].map(l => l.dataset.s);
+      light(`.link[data-p="${p}"]`);
+      skills.forEach(s => light(`.skill[data-s="${s}"]`));
+      a.classList.add('on', 'hot');
+    };
+    a.addEventListener('mouseenter', on); a.addEventListener('focus', on);
+    a.addEventListener('mouseleave', clear); a.addEventListener('blur', clear);
+  });
+  net.querySelectorAll('.skill').forEach(g => {
+    g.addEventListener('mouseenter', () => {
+      clear();
+      light(`.link[data-s="${g.dataset.s}"]`); light(`.slabel[data-s="${g.dataset.s}"]`); g.classList.add('on', 'hot');
+      g.dataset.p.split(' ').forEach(p => light(`.proj[data-p="${p}"]`));
+    });
+    g.addEventListener('mouseleave', clear);
+  });
+}

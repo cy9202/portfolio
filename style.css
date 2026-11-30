@@ -95,3 +95,46 @@ main { max-width: var(--max); margin: 0 auto; padding: 0 var(--gutter); }
   .r-year { min-width: 0; }
 }
 .items .item-date { margin: 0 0 10px; color: #777; font-size: 14px; font-style: italic; }
+
+/* 首頁網狀圖 */
+.hero-net { padding-bottom: 0; }
+.hero-net h1 { margin-bottom: 14px; text-transform: uppercase; font-size: clamp(24px, 2.8vw, 36px); font-weight: 400; letter-spacing: .12em; line-height: 1.2; }
+.net-wrap { margin: 0 0 clamp(40px, 6vw, 80px); }
+.net { display: block; width: 100%; height: auto; overflow: visible; }
+.net .link { stroke: var(--ink); stroke-width: 1.2; opacity: .55; transition: opacity .7s ease, stroke-width .7s ease; }
+.net .link.dash { stroke-dasharray: 5 5; opacity: .4; }
+.net .skill circle { opacity: .85; transition: opacity .7s ease; }
+.net .slabel { font-size: 14px; fill: var(--muted); opacity: 0; transition: opacity .7s ease; pointer-events: none; }
+.net .skill { cursor: default; }
+.net .disc { transition: transform .7s cubic-bezier(.2,.7,.2,1), opacity .7s ease; }
+.net .num { font-size: 30px; font-weight: 300; text-anchor: middle; fill: var(--ink); }
+.net .pname, .net .pterm { text-anchor: middle; opacity: 0; transform: translateY(6px); transition: opacity .7s ease, transform .7s ease; pointer-events: none; }
+.net .pname { font-size: 20px; font-weight: 400; fill: var(--ink); }
+.net .pterm { font-size: 14px; fill: var(--muted); }
+/* 聚焦：其他東西慢慢變淡 */
+.net.focus .link, .net.focus .skill circle, .net.focus .disc { opacity: .1; }
+.net.focus .on.link { opacity: .9; stroke-width: 1.5; }
+.net.focus .on.dash { opacity: .75; }
+.net.focus .on circle, .net.focus .on .disc { opacity: 1; }
+.net.focus .on text { opacity: 1; transform: none; }
+.net .proj.on.hot .disc { transform: scale(1.28); }
+.net .proj:focus { outline: none; }
+.legend { display: flex; gap: 28px; flex-wrap: wrap; justify-content: center; font-size: 13px; color: var(--muted); margin-top: 8px; }
+.legend span { display: inline-flex; align-items: center; gap: 8px; }
+.legend i { width: 26px; border-top: 1.2px solid var(--ink); }
+.legend i.d { border-top-style: dashed; }
+@media (max-width: 700px) { .net .num { font-size: 36px; } .net .pname { font-size: 26px; } }
+.net .slabel, .net .pname, .net .pterm { paint-order: stroke; stroke: #fff; stroke-width: 6px; stroke-linejoin: round; }
+.hero-net { max-width: none; }
+@media (min-width: 900px) { .hero-net .tagline { white-space: nowrap; font-size: clamp(17px, 1.75vw, 24px); } }
+.net .skill circle { opacity: 1; }
+.net.focus .on.slabel { opacity: 1; }
+/* 彩色點：滑到本身放大，專案被滑到時相連的點也微微放大 */
+.net .skill circle { transform-box: fill-box; transform-origin: center; transition: opacity .7s ease, transform .6s cubic-bezier(.2,.7,.2,1); }
+.net.focus .skill.on circle { transform: scale(1.3); }
+.net .skill.hot circle, .net.focus .skill.hot circle { transform: scale(1.8); }
+.net .skill { cursor: pointer; }
+/* 附錄：每段上面放該專案的圖 */
+.item-img { margin: 0 0 14px; border: 0; }
+.item-img img { width: 100%; height: auto; }
+.items article { margin-bottom: 24px; }
