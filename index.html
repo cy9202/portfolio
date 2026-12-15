@@ -13,115 +13,30 @@
 <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,300;0,400;0,600;1,300&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body class="home">
 <header class="top">
   <a class="brand" href="index.html">Yi-Yang Chang</a>
-  <nav><a href="index.html#work">Work</a><a href="about.html">About</a><a href="mailto:ian920211@gmail.com">Contact</a></nav>
+  <nav><a href="work.html">Work</a><a href="about.html">About</a><a href="mailto:ian920211@gmail.com">Contact</a></nav>
 </header>
 <main>
-<section class="hero hero-net">
-  <h1>Yi-Yang Chang</h1>
-  <p class="tagline">Exploring what the architect still decides when AI drafts, data reads the city and robots fabricate.</p>
+<section class="ring-hero" aria-label="Selected works">
+<div class="ring-stage">
+  <svg class="ring-lines" aria-hidden="true"></svg>
+  <div class="ring-items"></div>
+  <div class="ring-ui">
+    <div class="ring-tl"><h1 class="sr-only">Yi-Yang Chang</h1><p>Selected Works</p></div>
+    <div class="ring-modes" role="group" aria-label="Layout"><button type="button" data-mode="net" class=on>Network</button><button type="button" data-mode="tree">Tree</button></div>
+    <div class="ring-bl"><p class="ring-tag">Exploring what the architect still decides when AI drafts, data reads the city and robots fabricate.</p><p class="ring-hint">Hover to explore · click to open · <a href="work.html">All projects →</a></p></div>
+    <div class="ring-cap" aria-live="polite"></div>
+    <div class="ring-info" aria-hidden="true"></div>
+    <div class="ring-br"><span class="ring-count">01</span> — 08</div>
+  </div>
+  <noscript><p class="ring-nojs">Scroll down for the projects.</p></noscript>
+</div>
+<div class="proj-panel" hidden><div class="pp-back" aria-hidden="true"></div><div class="pp-sheet" role="dialog" aria-label="Project"><button class="pp-close" type="button" aria-label="Close">×</button><iframe title="Project" loading="eager"></iframe></div></div>
+<script type="application/json" id="ring-data">{"projects": [{"slug": "house-design", "no": "07", "title": "House Design", "sub": "One Stair, Two Lives", "line": "A stair divides a narrow Tainan townhouse into shop and home while keeping both under one roof.", "facts": [["Location", "Zhongcheng Rd., Chikan Vil., West Central Dist., Tainan"], ["Program", "Home for a family of three with dessert shop, bar and flower shop"]], "term": "Fall 2023", "terms": [0], "href": "projects/house-design.html", "imgs": [["img/cover/house.jpg", 0.629], ["img/net/house-design-31.jpg", 1.412], ["img/net/house-design-32.jpg", 1.412]]}, {"slug": "jiaba-elementary-school", "no": "06", "title": "Jiaba Elementary School", "sub": "A School That Becomes a Park After Class", "line": "A school that opens its campus to the greenway and becomes a public park once classes end.", "facts": [["Location", "Jiabei Vil., Shanhua Dist., Tainan"], ["Program", "Elementary school with community park and bike rental station"]], "term": "Spring 2024", "terms": [1], "href": "projects/jiaba-elementary-school.html", "imgs": [["img/cover/jiaba.jpg", 1.687], ["img/net/jiaba-elementary-school-23.jpg", 1.412], ["img/net/jiaba-elementary-school-24.jpg", 1.412]]}, {"slug": "spiritual-space", "no": "08", "title": "Spiritual Space", "sub": "A Descent for Letting Go", "line": "A memorial sunk below ground, where light and depth trace the stages of grief.", "facts": [["Location", "Zhuxi Stream, South Dist., Tainan"], ["Program", "Relic repository and memorial space with a second-hand store"]], "term": "Spring 2024", "terms": [1], "href": "projects/spiritual-space.html", "imgs": [["img/cover/spiritual.jpg", 2.528], ["img/net/spiritual-space-34.jpg", 1.412], ["img/net/spiritual-space-36.jpg", 1.412]]}, {"slug": "trajectory-urban-design", "no": "05", "title": "Trajectory - Tainan Urban Design", "sub": "The City's Next Center", "line": "A transit-oriented mall that links Tainan Station, university and the city center on land freed by railway undergrounding.", "facts": [["Location", "North of Tainan Station, Tainan City"], ["Program", "TOD commercial hub with three plazas and green corridors"], ["Team", "Team of 3, participated in all parts"]], "term": "Fall 2024 – Spring 2025", "terms": [2, 3], "href": "projects/trajectory-urban-design.html", "imgs": [["img/cover/trajectory.jpg", 2.5], ["img/net/trajectory-urban-design-28.jpg", 1.412], ["img/net/trajectory-urban-design-30.jpg", 1.412]]}, {"slug": "ai-architecture", "no": "01", "title": "Automated Architecture Workflow", "sub": "From Maker to Supervisor", "line": "Handing housing design to AI agents to find what the architect still decides. Mode 1 · AI as Tool / Mode 2 · AI as Team (OpenClaw).", "facts": [["Location", "Daguan Rd., Nantun Dist., Taichung"], ["Program", "Collective housing, 70 units"]], "term": "Fall 2025 – Spring 2026", "terms": [4, 5], "href": "projects/ai-architecture.html", "imgs": [["img/cover/ai.jpg", 2.548], ["img/net/ai-architecture-8.jpg", 1.412], ["img/net/ai-architecture-14.jpg", 1.412]]}, {"slug": "digital-fabrication", "no": "04", "title": "Digital Fabrication", "sub": "Work with Machines: KUKA Robot + CNC, 2 Prototypes", "line": "A lamp milled by a robot arm and a vase cast to fit its CNC-milled stand.", "facts": [["Software", "Rhino 8 · Grasshopper · Fusion 360 · KUKA"]], "term": "Spring 2026", "terms": [5], "href": "projects/digital-fabrication.html", "imgs": [["img/cover/fabrication.jpg", 1.779], ["img/net/digital-fabrication-25.jpg", 1.412], ["img/net/digital-fabrication-26.jpg", 1.412]]}, {"slug": "voice-to-model", "no": "02", "title": "Voice to Model", "sub": "Real-Time AI Modeling in VR", "line": "A tool that builds models from speech and refines them through conversation.", "facts": [["Role", "Individual project: concept, system design and development"]], "term": "Fall 2026", "terms": [6], "href": "projects/voice-to-model.html", "imgs": [["img/cover/voice-to-model.jpg", 2.505], ["img/net/voice-to-model-21.jpg", 1.412], ["img/net/voice-to-model-22.jpg", 1.412]]}, {"slug": "egress-review-add-in", "no": "03", "title": "Egress Review Add-in", "sub": "Work with AI: Revit Add-in Development", "line": "A Revit add-in that traces escape routes and checks them against the code limit.", "facts": [["Team", "Group project, 4 members (NCKU BIM course)"], ["Role", "Concept development, team task division, route calculation setup, system integration"]], "term": "Fall 2026", "terms": [6], "href": "projects/egress-review-add-in.html", "imgs": [["img/cover/egress.jpg", 1.179], ["img/net/egress-review-add-in-23.jpg", 1.412], ["img/net/egress-review-add-in-24.jpg", 1.412]]}], "tools": [{"name": "Site Sentiment Mapping", "color": "#7f9cb6", "links": {"ai-architecture": 1, "jiaba-elementary-school": 0}}, {"name": "Cost–Benefit & SROI", "color": "#8fac8e", "links": {"ai-architecture": 1, "jiaba-elementary-school": 0}}, {"name": "Population & Site Data", "color": "#7fabab", "links": {"ai-architecture": 1, "trajectory-urban-design": 0}}, {"name": "Climate Analysis", "color": "#c8b27e", "links": {"ai-architecture": 1, "trajectory-urban-design": 0}}, {"name": "Code, Egress & Flood Risk", "color": "#bc7f82", "links": {"ai-architecture": 1, "spiritual-space": 0, "egress-review-add-in": 1}}, {"name": "Program & Layout Generation", "color": "#9d92b4", "links": {"ai-architecture": 1, "house-design": 0, "voice-to-model": 1}}, {"name": "Experience Simulation", "color": "#a7b38c", "links": {"house-design": 0, "spiritual-space": 0, "voice-to-model": 1}}, {"name": "Structure & Dimensions", "color": "#c99b7b", "links": {"digital-fabrication": 0, "house-design": 0, "voice-to-model": 1}}, {"name": "Fabrication Prediction", "color": "#c49dab", "links": {"digital-fabrication": 0, "trajectory-urban-design": 0}}], "terms": ["Fall 2023", "Spring 2024", "Fall 2024", "Spring 2025", "Fall 2025", "Spring 2026", "Fall 2026"]}</script>
 </section>
-<figure class="net-wrap">
-<svg class="net" viewBox="0 60 1499 595" role="img" aria-label="Projects connected to the AI agent skills they use">
-<g class="links"><line class="link" data-p="ai-architecture" data-s="0" x1="581.9" y1="539.2" x2="623.1" y2="305.2"/><line class="link dash" data-p="jiaba-elementary-school" data-s="0" x1="569.4" y1="547.1" x2="164.0" y2="434.9"/><line class="link" data-p="ai-architecture" data-s="1" x1="350.2" y1="365.8" x2="581.0" y2="271.2"/><line class="link dash" data-p="jiaba-elementary-school" data-s="1" x1="329.3" y1="372.3" x2="164.7" y2="408.1"/><line class="link" data-p="ai-architecture" data-s="2" x1="1009.5" y1="366.7" x2="686.3" y2="266.6"/><line class="link dash" data-p="trajectory-urban-design" data-s="2" x1="1030.3" y1="373.8" x2="1103.2" y2="400.6"/><line class="link" data-p="ai-architecture" data-s="3" x1="736.9" y1="599.5" x2="648.8" y2="303.7"/><line class="link dash" data-p="trajectory-urban-design" data-s="3" x1="750.0" y1="605.4" x2="1104.8" y2="443.3"/><line class="link" data-p="ai-architecture" data-s="4" x1="470.8" y1="278.1" x2="577.7" y2="259.6"/><line class="link dash" data-p="spiritual-space" data-s="4" x1="449.2" y1="278.1" x2="339.5" y2="259.4"/><line class="link" data-p="egress-review-add-in" data-s="4" x1="459.9" y1="291.0" x2="459.1" y2="364.0"/><line class="link" data-p="ai-architecture" data-s="5" x1="809.1" y1="278.3" x2="688.2" y2="258.9"/><line class="link dash" data-p="house-design" data-s="5" x1="830.8" y1="278.0" x2="926.4" y2="260.2"/><line class="link" data-p="voice-to-model" data-s="5" x1="819.0" y1="291.0" x2="812.3" y2="364.2"/><line class="link dash" data-p="house-design" data-s="6" x1="905.2" y1="109.7" x2="954.7" y2="200.8"/><line class="link dash" data-p="spiritual-space" data-s="6" x1="889.3" y1="102.6" x2="338.7" y2="236.7"/><line class="link" data-p="voice-to-model" data-s="6" x1="896.9" y1="110.6" x2="822.7" y2="366.2"/><line class="link dash" data-p="digital-fabrication" data-s="7" x1="1150.9" y1="278.3" x2="1274.7" y2="258.7"/><line class="link dash" data-p="house-design" data-s="7" x1="1129.2" y1="278.0" x2="1036.5" y2="260.4"/><line class="link" data-p="voice-to-model" data-s="7" x1="1129.9" y1="284.3" x2="858.8" y2="398.3"/><line class="link dash" data-p="digital-fabrication" data-s="8" x1="1302.2" y1="389.2" x2="1319.0" y2="304.9"/><line class="link dash" data-p="trajectory-urban-design" data-s="8" x1="1289.1" y1="401.5" x2="1211.2" y2="412.3"/></g>
-<g class="skills"><g class="skill" data-s="0" data-p="ai-architecture jiaba-elementary-school"><circle cx="580" cy="550" r="11" fill="#7f9cb6"/></g><g class="skill" data-s="1" data-p="ai-architecture jiaba-elementary-school"><circle cx="340" cy="370" r="11" fill="#8fac8e"/></g><g class="skill" data-s="2" data-p="ai-architecture trajectory-urban-design"><circle cx="1020" cy="370" r="11" fill="#7fabab"/></g><g class="skill" data-s="3" data-p="ai-architecture trajectory-urban-design"><circle cx="740" cy="610" r="11" fill="#c8b27e"/></g><g class="skill" data-s="4" data-p="ai-architecture spiritual-space egress-review-add-in"><circle cx="460" cy="280" r="11" fill="#bc7f82"/></g><g class="skill" data-s="5" data-p="ai-architecture house-design voice-to-model"><circle cx="820" cy="280" r="11" fill="#9d92b4"/></g><g class="skill" data-s="6" data-p="house-design spiritual-space voice-to-model"><circle cx="900" cy="100" r="11" fill="#a7b38c"/></g><g class="skill" data-s="7" data-p="digital-fabrication house-design voice-to-model"><circle cx="1140" cy="280" r="11" fill="#c99b7b"/></g><g class="skill" data-s="8" data-p="digital-fabrication trajectory-urban-design"><circle cx="1300" cy="400" r="11" fill="#c49dab"/></g></g>
-<a class="proj" href="projects/ai-architecture.html" data-p="ai-architecture" aria-label="Automated Architecture Workflow"><g class="disc" style="transform-origin:633px 250px"><clipPath id="c-ai-architecture"><circle cx="633" cy="250" r="56"/></clipPath><image href="img/cover/ai.jpg" x="577" y="194" width="112" height="112" preserveAspectRatio="xMidYMid slice" clip-path="url(#c-ai-architecture)"/></g><text class="pname" x="633" y="148">Automated Architecture Workflow</text><text class="pterm" x="633" y="170">Fall 2025 – Spring 2026</text></a>
-<a class="proj" href="projects/voice-to-model.html" data-p="voice-to-model" aria-label="Voice to Model"><g class="disc" style="transform-origin:807px 420px"><clipPath id="c-voice-to-model"><circle cx="807" cy="420" r="56"/></clipPath><image href="img/cover/voice-to-model.jpg" x="751" y="364" width="112" height="112" preserveAspectRatio="xMidYMid slice" clip-path="url(#c-voice-to-model)"/></g><text class="pname" x="807" y="510">Voice to Model</text><text class="pterm" x="807" y="532">Fall 2026</text></a>
-<a class="proj" href="projects/egress-review-add-in.html" data-p="egress-review-add-in" aria-label="Egress Review Add-in"><g class="disc" style="transform-origin:459px 420px"><clipPath id="c-egress-review-add-in"><circle cx="459" cy="420" r="56"/></clipPath><image href="img/cover/egress.jpg" x="403" y="364" width="112" height="112" preserveAspectRatio="xMidYMid slice" clip-path="url(#c-egress-review-add-in)"/></g><text class="pname" x="459" y="510">Egress Review Add-in</text><text class="pterm" x="459" y="532">Fall 2026</text></a>
-<a class="proj" href="projects/digital-fabrication.html" data-p="digital-fabrication" aria-label="Digital Fabrication"><g class="disc" style="transform-origin:1330px 250px"><clipPath id="c-digital-fabrication"><circle cx="1330" cy="250" r="56"/></clipPath><image href="img/cover/fabrication.jpg" x="1274" y="194" width="112" height="112" preserveAspectRatio="xMidYMid slice" clip-path="url(#c-digital-fabrication)"/></g><text class="pname" x="1330" y="148">Digital Fabrication</text><text class="pterm" x="1330" y="170">Spring 2026</text></a>
-<a class="proj" href="projects/trajectory-urban-design.html" data-p="trajectory-urban-design" aria-label="Trajectory - Tainan Urban Design"><g class="disc" style="transform-origin:1156px 420px"><clipPath id="c-trajectory-urban-design"><circle cx="1156" cy="420" r="56"/></clipPath><image href="img/cover/trajectory.jpg" x="1100" y="364" width="112" height="112" preserveAspectRatio="xMidYMid slice" clip-path="url(#c-trajectory-urban-design)"/></g><text class="pname" x="1156" y="510">Trajectory - Tainan Urban Design</text><text class="pterm" x="1156" y="532">Fall 2024 – Spring 2025</text></a>
-<a class="proj" href="projects/jiaba-elementary-school.html" data-p="jiaba-elementary-school" aria-label="Jiaba Elementary School"><g class="disc" style="transform-origin:110px 420px"><clipPath id="c-jiaba-elementary-school"><circle cx="110" cy="420" r="56"/></clipPath><image href="img/cover/jiaba.jpg" x="54" y="364" width="112" height="112" preserveAspectRatio="xMidYMid slice" clip-path="url(#c-jiaba-elementary-school)"/></g><text class="pname" x="110" y="510">Jiaba Elementary School</text><text class="pterm" x="110" y="532">Spring 2024</text></a>
-<a class="proj" href="projects/house-design.html" data-p="house-design" aria-label="House Design"><g class="disc" style="transform-origin:981px 250px"><clipPath id="c-house-design"><circle cx="981" cy="250" r="56"/></clipPath><image href="img/cover/house.jpg" x="925" y="194" width="112" height="112" preserveAspectRatio="xMidYMid slice" clip-path="url(#c-house-design)"/></g><text class="pname" x="981" y="148">House Design</text><text class="pterm" x="981" y="170">Fall 2023</text></a>
-<a class="proj" href="projects/spiritual-space.html" data-p="spiritual-space" aria-label="Spiritual Space"><g class="disc" style="transform-origin:284px 250px"><clipPath id="c-spiritual-space"><circle cx="284" cy="250" r="56"/></clipPath><image href="img/cover/spiritual.jpg" x="228" y="194" width="112" height="112" preserveAspectRatio="xMidYMid slice" clip-path="url(#c-spiritual-space)"/></g><text class="pname" x="284" y="148">Spiritual Space</text><text class="pterm" x="284" y="170">Spring 2024</text></a>
-<g class="labels"><text class="skill slabel" data-s="0" x="580" y="588" text-anchor="middle">Site Sentiment Mapping</text><text class="skill slabel" data-s="1" x="322" y="348" text-anchor="end">Cost–Benefit &amp; SROI</text><text class="skill slabel" data-s="2" x="1038" y="348" text-anchor="start">Population &amp; Site Data</text><text class="skill slabel" data-s="3" x="740" y="648" text-anchor="middle">Climate Analysis</text><text class="skill slabel" data-s="4" x="460" y="252" text-anchor="middle">Code, Egress &amp; Flood Risk</text><text class="skill slabel" data-s="5" x="820" y="252" text-anchor="middle">Program &amp; Layout Generation</text><text class="skill slabel" data-s="6" x="900" y="72" text-anchor="middle">Experience Simulation</text><text class="skill slabel" data-s="7" x="1140" y="252" text-anchor="middle">Structure &amp; Dimensions</text><text class="skill slabel" data-s="8" x="1326" y="405" text-anchor="start">Fabrication Prediction</text></g>
-</svg>
-<figcaption class="legend"><span><i></i>AI used in the project</span><span><i class="d"></i>Where AI could have helped, looking back</span></figcaption>
-</figure>
-<section id="work" class="work">
-  <a class="card" href="projects/ai-architecture.html">
-    <div class="card-img"><img src="img/cover/ai.jpg" alt="Automated Architecture Workflow" loading="lazy"></div>
-    <div class="card-text">
-      <span class="no">01</span>
-      <h2>Automated Architecture Workflow</h2>
-      <p class="term">Fall 2025 – Spring 2026</p>
-      <p class="line">Handing housing design to AI agents to find what the architect still decides. Mode 1 · AI as Tool / Mode 2 · AI as Team (OpenClaw).</p>
-    </div>
-  </a>
-  <a class="card" href="projects/voice-to-model.html">
-    <div class="card-img"><img src="img/cover/voice-to-model.jpg" alt="Voice to Model" loading="lazy"></div>
-    <div class="card-text">
-      <span class="no">02</span>
-      <h2>Voice to Model</h2>
-      <p class="term">Fall 2026</p>
-      <p class="line">A tool that builds models from speech and refines them through conversation.</p>
-    </div>
-  </a>
-  <a class="card" href="projects/egress-review-add-in.html">
-    <div class="card-img"><img src="img/cover/egress.jpg" alt="Egress Review Add-in" loading="lazy"></div>
-    <div class="card-text">
-      <span class="no">03</span>
-      <h2>Egress Review Add-in</h2>
-      <p class="term">Fall 2026</p>
-      <p class="line">A Revit add-in that traces escape routes and checks them against the code limit.</p>
-    </div>
-  </a>
-  <a class="card" href="projects/digital-fabrication.html">
-    <div class="card-img"><img src="img/cover/fabrication.jpg" alt="Digital Fabrication" loading="lazy"></div>
-    <div class="card-text">
-      <span class="no">04</span>
-      <h2>Digital Fabrication</h2>
-      <p class="term">Spring 2026</p>
-      <p class="line">A lamp milled by a robot arm and a vase cast to fit its CNC-milled stand.</p>
-    </div>
-  </a>
-  <a class="card" href="projects/trajectory-urban-design.html">
-    <div class="card-img"><img src="img/cover/trajectory.jpg" alt="Trajectory - Tainan Urban Design" loading="lazy"></div>
-    <div class="card-text">
-      <span class="no">05</span>
-      <h2>Trajectory - Tainan Urban Design</h2>
-      <p class="term">Fall 2024 – Spring 2025</p>
-      <p class="line">A transit-oriented mall that links Tainan Station, university and the city center on land freed by railway undergrounding.</p>
-    </div>
-  </a>
-  <a class="card" href="projects/jiaba-elementary-school.html">
-    <div class="card-img"><img src="img/cover/jiaba.jpg" alt="Jiaba Elementary School" loading="lazy"></div>
-    <div class="card-text">
-      <span class="no">06</span>
-      <h2>Jiaba Elementary School</h2>
-      <p class="term">Spring 2024</p>
-      <p class="line">A school that opens its campus to the greenway and becomes a public park once classes end.</p>
-    </div>
-  </a>
-  <a class="card" href="projects/house-design.html">
-    <div class="card-img"><img src="img/cover/house.jpg" alt="House Design" loading="lazy"></div>
-    <div class="card-text">
-      <span class="no">07</span>
-      <h2>House Design</h2>
-      <p class="term">Fall 2023</p>
-      <p class="line">A stair divides a narrow Tainan townhouse into shop and home while keeping both under one roof.</p>
-    </div>
-  </a>
-  <a class="card" href="projects/spiritual-space.html">
-    <div class="card-img"><img src="img/cover/spiritual.jpg" alt="Spiritual Space" loading="lazy"></div>
-    <div class="card-text">
-      <span class="no">08</span>
-      <h2>Spiritual Space</h2>
-      <p class="term">Spring 2024</p>
-      <p class="line">A memorial sunk below ground, where light and depth trace the stages of grief.</p>
-    </div>
-  </a>
-  <a class="card" href="projects/appendix.html">
-    <div class="card-img"><img src="img/cover/appendix.jpg" alt="Appendix" loading="lazy"></div>
-    <div class="card-text">
-      <span class="no">09</span>
-      <h2>Appendix</h2>
-      <p class="term">2023 – 2026</p>
-      <p class="line">A New York housing workshop, practice, competitions and community building.</p>
-    </div>
-  </a>
-</section>
+<script src="ring.js" defer></script>
 </main>
 <footer class="foot">
   <span>© 2026 Yi-Yang Chang</span>

@@ -138,3 +138,197 @@ main { max-width: var(--max); margin: 0 auto; padding: 0 var(--gutter); }
 .item-img { margin: 0 0 14px; border: 0; }
 .item-img img { width: 100%; height: auto; }
 .items article { margin-bottom: 24px; }
+/* 首頁樹狀圖（tree_net.py）：上排 AI 工具、彩色細線、案子圖片、下排學期 */
+.tree-scroll { overflow-x: auto; }
+.net.tree { min-width: 980px; }
+.tree .link { stroke-width: 1.1; opacity: .75; fill: none; }
+.tree .link.dash { stroke-dasharray: 4 4; opacity: .6; }
+.tree .root { fill: none; stroke: #bdbdbd; stroke-width: .9; transition: opacity .7s ease; }
+.tree .stick { stroke-width: 1.4; }
+.tree .shead { font-size: 13px; text-anchor: middle; letter-spacing: .02em; transition: opacity .7s ease; }
+.tree .skill { cursor: pointer; }
+.tree .hit { fill: transparent; }
+.tree .pimg, .tree .th { transition: opacity .7s ease, filter .7s ease; }
+.tree .th { opacity: .9; }
+.tree .twig { stroke: #9a9a9a; stroke-width: .8; }
+.tree .pname, .tree .pterm { opacity: 1; transform: none; font-size: 13px; text-anchor: middle; paint-order: stroke; stroke: #fff; stroke-width: 5px; }
+.tree .pterm { font-size: 11px; }
+.tree .pdot { fill: var(--ink); }
+.tree .tlabel { font-size: 17px; font-weight: 300; text-anchor: middle; fill: var(--ink); }
+.tree .proj { transition: opacity .7s ease; }
+.net.tree.focus .link, .net.tree.focus .root { opacity: .08; }
+.net.tree.focus .proj, .net.tree.focus .shead { opacity: .18; }
+.net.tree.focus .on.link { opacity: 1; stroke-width: 1.8; }
+.net.tree.focus .on.root { opacity: 1; stroke: #555; }
+.net.tree.focus .proj.on, .net.tree.focus .skill.on .shead { opacity: 1; }
+.net.tree .proj.hot .pimg { filter: brightness(1.05); }
+.tree .shead { fill: #3a3a3a !important; font-size: 14px; }
+.tree .stick { stroke-width: 2.2; }
+/* 首頁漂浮圓環（ring_hero.py＋ring.js） */
+.ring-hero { --top-h: 56px; --bg2: #ebebea; position: relative; width: 100vw; margin-left: calc(50% - 50vw); background: var(--bg2); }
+.ring-stage { position: relative; height: calc(100svh - var(--top-h)); min-height: 560px; overflow: hidden; }
+.ring-lines { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+.ring-lines path { fill: none; stroke-width: 1; opacity: .6; transition: opacity .5s ease, stroke-width .5s ease; }
+.ring-lines path.dash { stroke-dasharray: 4 4; opacity: .5; }
+.ring-items { position: absolute; inset: 0; }
+.rc { position: absolute; left: 0; top: 0; display: block; will-change: transform; transition: opacity .5s ease; }
+.rc img { width: 100%; height: 100%; object-fit: cover; display: block; background: #fff; box-shadow: 0 8px 22px rgba(0,0,0,.10); transition: transform .45s cubic-bezier(.2,.7,.2,1); }
+.rc.hot img { transform: scale(1.14); }
+.rc-t { position: absolute; left: 50%; top: 100%; transform: translateX(-50%); margin-top: 6px; font-size: 12px; line-height: 1.25; text-align: center; white-space: nowrap; color: var(--ink); opacity: 0; transition: opacity .5s ease; pointer-events: none; }
+.rc-t small { display: block; font-size: 10.5px; color: var(--muted); }
+.mode-tree .rc-t { opacity: 1; }
+.rt { position: absolute; left: 0; top: 0; will-change: transform; font-size: 12px; line-height: 1.2; color: #333; white-space: nowrap; cursor: default; transition: opacity .5s ease; }
+.rt i { position: absolute; left: -5px; top: -5px; width: 10px; height: 10px; border-radius: 50%; transition: transform .4s ease; }
+.rt span { position: absolute; left: 10px; top: -8px; text-shadow: 0 0 3px var(--bg2), 0 0 3px var(--bg2), 0 0 6px var(--bg2); }
+.rt:hover i, .rt.on i { transform: scale(1.5); }
+.mode-tree .rt span { left: 0; top: auto; bottom: 10px; transform: translateX(-50%); width: 120px; white-space: normal; text-align: center; }
+.ring-ui > div { position: absolute; z-index: 3000; }
+.ring-tl { top: 20px; left: var(--gutter); }
+.ring-tl h1 { margin: 0; font-size: 12px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; }
+.ring-tl p { margin: 4px 0 0; font-size: 12px; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); }
+.ring-modes { top: 18px; right: var(--gutter); display: flex; gap: 8px; }
+.ring-modes button { font: inherit; font-size: 13px; padding: 4px 16px; border: 1px solid #222; border-radius: 999px; background: transparent; color: #222; cursor: pointer; transition: background .3s, color .3s; }
+.ring-modes button.on, .ring-modes button:hover { background: #111; color: #fff; }
+.ring-bl { left: var(--gutter); bottom: 20px; max-width: 34ch; }
+.ring-tag { margin: 0 0 10px; font-size: 14px; line-height: 1.4; }
+.ring-hint { margin: 0; font-size: 11px; letter-spacing: .16em; text-transform: uppercase; color: var(--muted); }
+.ring-br { right: var(--gutter); bottom: 20px; font-size: 13px; letter-spacing: .08em; }
+.ring-cap { left: 50%; bottom: 20px; transform: translateX(-50%); text-align: center; font-size: 15px; opacity: 0; transition: opacity .4s ease; pointer-events: none; }
+.ring-cap span { display: block; font-size: 12px; color: var(--muted); }
+.ring-hero.focus .ring-cap { opacity: 1; }
+.ring-hero.focus .rc, .ring-hero.focus .rt { opacity: .14; }
+.ring-hero.focus .rc.on, .ring-hero.focus .rt.on { opacity: 1; }
+.ring-hero.focus .ring-lines path { opacity: .05; }
+.ring-hero.focus .ring-lines path.on { opacity: 1; stroke-width: 1.8; }
+.ring-nojs { position: absolute; inset: 0; display: grid; place-items: center; }
+.ring-hero + .work { margin-top: clamp(40px, 6vw, 80px); }
+@media (max-width: 700px) {
+  .ring-modes { top: 70px; left: var(--gutter); right: auto; }
+  .ring-modes button { padding: 3px 12px; font-size: 12px; }
+  .rt { font-size: 10px; }
+  .ring-tag { display: none; }
+  .ring-cap { bottom: 46px; }
+}
+/* 滑到圖片／AI 工具：旁邊浮出資訊卡，其他更淡 */
+.ring-ui .ring-info { left: 0; top: 0; z-index: 4000; width: 300px; padding: 18px 20px 16px; background: rgba(255,255,255,.96); box-shadow: 0 14px 40px rgba(0,0,0,.12); font-size: 13px; line-height: 1.45; pointer-events: none; opacity: 0; transition: opacity .3s ease; }
+.ring-info.show { opacity: 1; }
+.ring-info h3 { margin: 2px 0 4px; font-size: 19px; font-weight: 400; line-height: 1.2; }
+.ring-info p { margin: 0; }
+.ring-info .ri-no { font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); }
+.ring-info .ri-sub { font-style: italic; color: #444; margin-bottom: 8px; }
+.ring-info .ri-line { margin-bottom: 10px; }
+.ring-info dl { display: grid; grid-template-columns: auto 1fr; gap: 2px 10px; margin: 0 0 10px; font-size: 12px; }
+.ring-info dt { color: var(--muted); }
+.ring-info dd { margin: 0; }
+.ring-info .ri-h { font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); margin: 4px 0 4px; }
+.ring-info ul { list-style: none; margin: 0 0 10px; padding: 0; font-size: 12.5px; }
+.ring-info li { display: flex; align-items: center; gap: 8px; padding: 1px 0; }
+.ring-info li span { color: var(--muted); font-size: 11px; }
+.ring-info li i { flex: none; width: 8px; height: 8px; border-radius: 50%; }
+.ring-info li.maybe i { background: transparent !important; box-shadow: inset 0 0 0 1.5px #999; }
+.ring-info li.maybe { color: #777; }
+.ring-info .ri-go { font-size: 12px; color: var(--accent); }
+.ring-info .ri-key { font-size: 11px; color: var(--muted); }
+.ring-hero.focus .rc, .ring-hero.focus .rt { opacity: .1; filter: grayscale(1); }
+.ring-hero.focus .rc.on, .ring-hero.focus .rt.on { opacity: 1; filter: none; }
+.rc, .rt { transition: opacity .5s ease, filter .5s ease; }
+.ring-hero.focus .ring-lines path { opacity: .03; }
+.ring-hero.focus .ring-tl, .ring-hero.focus .ring-bl { opacity: .3; transition: opacity .5s; }
+.ring-cap { display: none; }
+@media (max-width: 700px) { .ring-ui .ring-info { width: min(280px, 80vw); } }
+/* 首頁只放網格、佔滿一頁；作品清單移到 work.html */
+body.home { overflow: hidden; }
+body.home main { max-width: none; padding: 0; }
+body.home .foot { display: none; }
+body.home .ring-hero { width: 100%; margin-left: 0; }
+body.home .ring-stage { height: calc(100vh - var(--top-h)); height: calc(100dvh - var(--top-h)); min-height: 0; }
+.ring-hint a { color: var(--ink); border-bottom: 1px solid currentColor; }
+.ring-hint a:hover { color: var(--accent); }
+.work-head { padding-bottom: clamp(24px, 4vw, 48px); }
+.ring-bl { max-width: none; }
+.ring-tag { max-width: 34ch; }
+.ring-hint { white-space: nowrap; }
+@media (max-width: 700px) { .ring-hint { white-space: normal; max-width: 60vw; } }
+/* 資訊改成直接條列在空白處（沒有白框） */
+.ring-ui .ring-info { width: 280px; padding: 0; background: none; box-shadow: none; transition: opacity .4s ease; }
+.ring-info h3 { font-size: 22px; }
+.ring-info p, .ring-info li, .ring-info dl, .ring-info h3 { text-shadow: 0 0 6px var(--bg2), 0 0 3px var(--bg2), 0 0 2px var(--bg2); }
+.ring-info .ri-line { padding-left: 10px; border-left: 1.5px solid #bbb; }
+.ring-info dl { border-top: 1px solid #cfcfcf; padding-top: 8px; }
+.ring-info .ri-h { border-top: 1px solid #cfcfcf; padding-top: 8px; }
+.ring-info .ri-go { color: var(--ink); font-size: 11px; letter-spacing: .12em; text-transform: uppercase; }
+.ring-hero.focus .ring-tl, .ring-hero.focus .ring-bl { opacity: 0; }
+/* 點圖片：案子在右側面板打開（同一頁） */
+.proj-panel { position: fixed; inset: var(--top-h, 56px) 0 0 0; z-index: 9000; }
+.proj-panel[hidden] { display: none; }
+.pp-back { position: absolute; inset: 0; cursor: pointer; }
+.pp-sheet { position: absolute; top: 0; right: 0; bottom: 0; width: min(1120px, 80vw); background: #fff; box-shadow: -20px 0 60px rgba(0,0,0,.12); transform: translateX(102%); transition: transform .5s cubic-bezier(.2,.7,.2,1); }
+.proj-panel.open .pp-sheet { transform: none; }
+.pp-sheet iframe { width: 100%; height: 100%; border: 0; display: block; }
+.pp-close { position: absolute; top: 10px; left: -52px; width: 40px; height: 40px; border-radius: 50%; border: 1px solid #222; background: var(--bg2); font-size: 22px; line-height: 1; cursor: pointer; }
+.pp-close:hover { background: #111; color: #fff; }
+.ring-hero.panel-open .rc, .ring-hero.panel-open .rt, .ring-hero.panel-open .ring-lines { opacity: .25; transition: opacity .5s; }
+.ring-hero.panel-open .ring-info { opacity: 0; }
+@media (max-width: 800px) { .pp-sheet { width: 100vw; } .pp-close { left: auto; right: 12px; } }
+/* iframe 裡的案子頁：不要頁首頁尾 */
+.embed .top, .embed .foot { display: none; }
+/* 資訊文字放大：標題更明顯 */
+.ring-ui .ring-info { width: 340px; font-size: 14.5px; line-height: 1.5; }
+.ring-info h3 { font-size: 30px; font-weight: 600; letter-spacing: -.01em; line-height: 1.1; margin: 4px 0 6px; }
+.ring-info .ri-no { font-size: 12px; font-weight: 600; color: #555; }
+.ring-info .ri-sub { font-size: 16px; color: #333; margin-bottom: 10px; }
+.ring-info .ri-line { font-size: 15px; color: #222; }
+.ring-info dl { font-size: 13.5px; gap: 3px 12px; }
+.ring-info .ri-h { font-size: 12px; font-weight: 600; color: #555; }
+.ring-info ul { font-size: 14px; }
+.ring-info li { padding: 2px 0; }
+.ring-info li i { width: 9px; height: 9px; }
+.ring-info .ri-go { font-size: 12px; font-weight: 600; }
+/* 背景：淡網格＋雜訊顆粒 */
+.ring-stage { isolation: isolate; }
+.ring-stage::before, .ring-stage::after { content: ""; position: absolute; inset: 0; pointer-events: none; z-index: -1; }
+.ring-stage::before {
+  background-image:
+    linear-gradient(rgba(0,0,0,.055) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0,0,0,.055) 1px, transparent 1px),
+    linear-gradient(rgba(0,0,0,.025) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0,0,0,.025) 1px, transparent 1px);
+  background-size: 160px 160px, 160px 160px, 32px 32px, 32px 32px;
+  background-position: -1px -1px;
+}
+.ring-stage::after {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .55 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  opacity: .22; mix-blend-mode: multiply;
+}
+/* 網格只要一種深淺 */
+.ring-stage::before {
+  background-image: linear-gradient(rgba(0,0,0,.045) 1px, transparent 1px), linear-gradient(90deg, rgba(0,0,0,.045) 1px, transparent 1px);
+  background-size: 40px 40px, 40px 40px;
+}
+.ring-stage::before {
+  background-image: linear-gradient(rgba(0,0,0,.04) 1px, transparent 1px), linear-gradient(90deg, rgba(0,0,0,.04) 1px, transparent 1px);
+  background-size: 20px 20px, 20px 20px;
+}
+/* 資訊文字跟著視窗高度縮放，矮螢幕也放得下、不貼邊 */
+.ring-ui .ring-info { width: clamp(260px, 44vh, 340px); font-size: clamp(11.5px, 1.75vh, 14.5px); }
+.ring-info h3 { font-size: clamp(20px, 3.6vh, 30px); }
+.ring-info .ri-sub { font-size: clamp(12.5px, 1.9vh, 16px); margin-bottom: .6em; }
+.ring-info .ri-line { font-size: clamp(12px, 1.8vh, 15px); margin-bottom: .7em; }
+.ring-info dl { font-size: clamp(11px, 1.65vh, 13.5px); margin-bottom: .7em; padding-top: .5em; }
+.ring-info ul { font-size: clamp(11.5px, 1.7vh, 14px); margin-bottom: .6em; }
+.ring-info li { padding: 0; }
+.ring-info .ri-no, .ring-info .ri-h, .ring-info .ri-go { font-size: clamp(10px, 1.45vh, 12px); }
+.ring-info .ri-h { padding-top: .5em; margin: .3em 0 .3em; }
+@media (max-height: 720px) {
+  .ring-ui .ring-info { width: clamp(300px, 60vh, 380px); }
+  .ring-info dl { display: none; }
+  .ring-info ul { columns: 2; column-gap: 14px; }
+  .ring-info li { break-inside: avoid; align-items: flex-start; }
+  .ring-info li i { margin-top: .45em; }
+}
+/* 名字只給搜尋引擎/讀屏，不顯示（頁首已有） */
+.sr-only { position: absolute !important; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.ring-tl p { margin-top: 0; }
+/* About 個人照 */
+.about-photo { margin: 0 0 28px; width: min(320px, 70%); }
+.about-photo img { display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; }
